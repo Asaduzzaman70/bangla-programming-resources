@@ -4,6 +4,8 @@
 import re
 import collections
 
+import utils.transport
+import utils.session
 fileName = "blog-list.md"
 
 headerStub = """
